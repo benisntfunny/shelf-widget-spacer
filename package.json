@@ -1,13 +1,10 @@
 {
-  "name": "@shelf-widgets/spacer",
+  "name": "@beneubank/shelf-widget-spacer",
   "version": "1.0.0",
-  "description": "Empty flexible space for layout control",
+  "description": "Spacer widget for Shelf - empty space between widgets",
   "main": "src/index.jsx",
-  "files": ["src"],
-  "keywords": ["shelf", "shelf-widget", "spacer"],
-  "author": "Ben Eubank",
-  "license": "MIT",
   "peerDependencies": {
     "react": ">=18"
-  }
+  },
+  "license": "MIT"
 }
